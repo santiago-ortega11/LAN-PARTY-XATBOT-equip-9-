@@ -1,1 +1,14 @@
+# Historial de cambios (Changelog)
 
+Aquí se registran todas las versiones y mejoras importantes del proyecto.
+
+## [1.1.0] - 2026-12-09
+### Añadido
+- Comentarios explicativos en todos los bloques del código.
+- Nombres de variables descriptivos para mejorar la lectura.
+### Modificado
+- Mejoras en el código realizadas con asistencia de IA.
+
+## [1.0.0] - 2026-12-01
+### Añadido
+- Versión inicial funcional del proyecto.

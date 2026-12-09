@@ -1,16 +1,13 @@
-# Nombre de tu Proyecto
+# LAN PARTY CASTELLBISBAL
 
-Breve descripción de 2 o 3 líneas explicando qué hace tu programa y para qué sirve.
+Aquest projecte consisteix en un **xatbot interactiu** dissenyat específicament per a la **LAN Party local de Castellbisbal**. L'objectiu principal de l'assistent és oferir informació ràpida i resoldre dubtes freqüents dels participants sobre horaris, tornejos, ubicació, normativa i requisits tècnics de l'esdeveniment.
 
-## Tecnologías utilizadas
-* Lenguaje principal (ej. Python, JavaScript, Java, HTML/CSS...)
-* Librerías o herramientas extra (si has usado alguna)
+## Tecnologies utilitzades
+* **Llenguatge principal:** Python / JavaScript *(deixa només el que hagis fet servir)*
+* **Intel·ligència Artificial:** Assistència en el desenvolupament, optimització de la lògica de respostes i documentació del codi.
+* **Control de versions:** Git i GitHub.
 
-## Cómo instalar y ejecutar el proyecto
-1. Clona o descarga este repositorio en tu ordenador.
-2. Abre la carpeta del proyecto en tu editor de código (ej. Visual Studio Code).
-3. Ejecuta el archivo principal (ej. `python main.py` o abre `index.html` en el navegador).
-
-## Estructura del proyecto
-* `archivo1.py`: Explicación breve de lo que hace este archivo.
-* `archivo2.py`: Explicación breve de lo que hace este archivo.
+## Com instal·lar i executar el projecte
+1. Clona o descarrega aquest repositori al teu ordinador:
+   ```bash
+   git clone [https://github.com/el-teu-usuari/lan-party-castellbisbal.git](https://github.com/el-teu-usuari/lan-party-castellbisbal.git)

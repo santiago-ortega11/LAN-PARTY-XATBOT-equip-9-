@@ -1,14 +1,18 @@
-# Historial de cambios (Changelog)
+# Historial de canvis (Changelog) - LAN PARTY CASTELLBISBAL
 
-Aquí se registran todas las versiones y mejoras importantes del proyecto.
+Tots els canvis notables i millores del xatbot de la LAN Party local de Castellbisbal es documenten en aquest fitxer.
 
 ## [1.1.0] - 2026-12-09
-### Añadido
-- Comentarios explicativos en todos los bloques del código.
-- Nombres de variables descriptivos para mejorar la lectura.
-### Modificado
-- Mejoras en el código realizadas con asistencia de IA.
+### Afegit
+- Comentaris explicatius detallats en tots els blocs lògics del codi del xatbot.
+- Documentació completa del repositori (`README.md`, `CHANGELOG.md` i `CONTRIBUTING.md`).
+- Respostes ampliades sobre horaris, tornejos i normativa de la LAN Party.
+
+### Modificat
+- Reanomenament de variables genèriques per noms descriptius per millorar la llegibilitat del codi.
+- Optimització de la lògica de detecció de preguntes freqüents mitjançant iteracions amb IA.
 
 ## [1.0.0] - 2026-12-01
-### Añadido
-- Versión inicial funcional del proyecto.
+### Afegit
+- Versió inicial funcional del xatbot per a la LAN Party Castellbisbal.
+- Estructura base del projecte i flux principal de conversa amb l'usuari.
